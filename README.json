@@ -15,11 +15,11 @@
             "id": 153711945,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:24:16Z",
+            "last_commit": "2026-11-29T02:08:53Z",
             "open_issues": 1698,
             "owner": "dotnet",
             "repo": "wpf",
-            "stars": 7764,
+            "stars": 7765,
             "topics": [
               "dotnet",
               "help-wanted",
@@ -73,7 +73,7 @@
                 "open_issues": 139,
                 "owner": "MaterialDesignInXAML",
                 "repo": "MaterialDesignInXamlToolkit",
-                "stars": 16310,
+                "stars": 16309,
                 "topics": [
                   "c-sharp",
                   "design",
@@ -208,7 +208,7 @@
                 "open_issues": 4,
                 "owner": "Kinnara",
                 "repo": "ModernWpf",
-                "stars": 4967,
+                "stars": 4966,
                 "topics": [
                   "csharp",
                   "desktop",
@@ -385,7 +385,7 @@
                 "open_issues": 94,
                 "owner": "iNKORE-NET",
                 "repo": "UI.WPF.Modern",
-                "stars": 1052,
+                "stars": 1051,
                 "topics": [
                   "controls",
                   "csharp-library",
@@ -468,7 +468,7 @@
                 "id": 1045629604,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:59:44Z",
+                "last_commit": "2026-11-28T21:05:54Z",
                 "open_issues": 0,
                 "owner": "blakepell",
                 "repo": "MosaicUIWpf",
@@ -534,7 +534,7 @@
                 "open_issues": 155,
                 "owner": "mpvnet-player",
                 "repo": "mpv.net",
-                "stars": 5587,
+                "stars": 5591,
                 "topics": [
                   "audio-player",
                   "command-line",
@@ -1304,7 +1304,7 @@
             "open_issues": 139,
             "owner": "MaterialDesignInXAML",
             "repo": "MaterialDesignInXamlToolkit",
-            "stars": 16310,
+            "stars": 16309,
             "topics": [
               "c-sharp",
               "design",
@@ -1372,7 +1372,7 @@
             "open_issues": 4,
             "owner": "Kinnara",
             "repo": "ModernWpf",
-            "stars": 4967,
+            "stars": 4966,
             "topics": [
               "csharp",
               "desktop",
@@ -1428,7 +1428,7 @@
             "open_issues": 9,
             "owner": "PrismLibrary",
             "repo": "Prism",
-            "stars": 6873,
+            "stars": 6874,
             "topics": [
               "c-sharp",
               "hacktoberfest",
@@ -1843,7 +1843,7 @@
             "open_issues": 17,
             "owner": "snoopwpf",
             "repo": "snoopwpf",
-            "stars": 2550,
+            "stars": 2553,
             "topics": [
               "hacktoberfest",
               "snoop",
@@ -1942,7 +1942,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:18:39.556Z",
+    "last_updated": "2026-11-29T17:23:41.248Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome WPF resources, libraries and UI controls.",
@@ -1954,7 +1954,7 @@
       "open_issues": 6,
       "owner": "Carlos487",
       "repo": "awesome-wpf",
-      "stars": 2178,
+      "stars": 2177,
       "topics": [
         "awesome",
         "awesome-list",
