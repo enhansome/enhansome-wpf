@@ -15,11 +15,11 @@
             "id": 153711945,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-29T02:08:53Z",
-            "open_issues": 1698,
+            "last_commit": "2026-11-30T18:45:30Z",
+            "open_issues": 1695,
             "owner": "dotnet",
             "repo": "wpf",
-            "stars": 7765,
+            "stars": 7768,
             "topics": [
               "dotnet",
               "help-wanted",
@@ -73,7 +73,7 @@
                 "open_issues": 139,
                 "owner": "MaterialDesignInXAML",
                 "repo": "MaterialDesignInXamlToolkit",
-                "stars": 16309,
+                "stars": 16312,
                 "topics": [
                   "c-sharp",
                   "design",
@@ -105,7 +105,7 @@
                 "open_issues": 6,
                 "owner": "MahApps",
                 "repo": "MahApps.Metro",
-                "stars": 9840,
+                "stars": 9841,
                 "topics": [
                   "c-sharp",
                   "hacktoberfest",
@@ -138,7 +138,7 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-17T07:07:59Z",
-                "open_issues": 456,
+                "open_issues": 457,
                 "owner": "lepoco",
                 "repo": "wpfui",
                 "stars": 9789,
@@ -175,7 +175,7 @@
                 "open_issues": 329,
                 "owner": "HandyOrg",
                 "repo": "HandyControl",
-                "stars": 7236,
+                "stars": 7235,
                 "topics": [
                   "color-picker",
                   "control",
@@ -237,7 +237,7 @@
                 "open_issues": 785,
                 "owner": "xceedsoftware",
                 "repo": "wpftoolkit",
-                "stars": 4173,
+                "stars": 4172,
                 "topics": [
                   "controls",
                   "datagrid",
@@ -534,7 +534,7 @@
                 "open_issues": 155,
                 "owner": "mpvnet-player",
                 "repo": "mpv.net",
-                "stars": 5591,
+                "stars": 5595,
                 "topics": [
                   "audio-player",
                   "command-line",
@@ -852,7 +852,7 @@
                 "open_issues": 98,
                 "owner": "ForNeVeR",
                 "repo": "xaml-math",
-                "stars": 719,
+                "stars": 721,
                 "topics": [
                   "dotnet",
                   "formula",
@@ -1304,7 +1304,7 @@
             "open_issues": 139,
             "owner": "MaterialDesignInXAML",
             "repo": "MaterialDesignInXamlToolkit",
-            "stars": 16309,
+            "stars": 16312,
             "topics": [
               "c-sharp",
               "design",
@@ -1336,7 +1336,7 @@
             "open_issues": 6,
             "owner": "MahApps",
             "repo": "MahApps.Metro",
-            "stars": 9840,
+            "stars": 9841,
             "topics": [
               "c-sharp",
               "hacktoberfest",
@@ -1458,7 +1458,7 @@
             "open_issues": 193,
             "owner": "MvvmCross",
             "repo": "MvvmCross",
-            "stars": 3921,
+            "stars": 3920,
             "topics": [
               "android",
               "c-sharp",
@@ -1499,7 +1499,7 @@
             "open_issues": 110,
             "owner": "Caliburn-Micro",
             "repo": "Caliburn.Micro",
-            "stars": 2866,
+            "stars": 2867,
             "topics": [
               "avalonia-ui",
               "c-sharp",
@@ -1839,7 +1839,7 @@
             "id": 4137931,
             "language": "C#",
             "license": "MS-PL",
-            "last_commit": "2026-11-18T20:00:10Z",
+            "last_commit": "2026-11-29T19:39:07Z",
             "open_issues": 17,
             "owner": "snoopwpf",
             "repo": "snoopwpf",
@@ -1942,7 +1942,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:23:41.248Z",
+    "last_updated": "2026-11-30T21:54:21.369Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome WPF resources, libraries and UI controls.",
