@@ -15,8 +15,8 @@
             "id": 153711945,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-12-01T05:02:40Z",
-            "open_issues": 1698,
+            "last_commit": "2026-12-03T10:54:53Z",
+            "open_issues": 1701,
             "owner": "dotnet",
             "repo": "wpf",
             "stars": 7770,
@@ -73,7 +73,7 @@
                 "open_issues": 139,
                 "owner": "MaterialDesignInXAML",
                 "repo": "MaterialDesignInXamlToolkit",
-                "stars": 16313,
+                "stars": 16311,
                 "topics": [
                   "c-sharp",
                   "design",
@@ -138,10 +138,10 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-17T07:07:59Z",
-                "open_issues": 457,
+                "open_issues": 454,
                 "owner": "lepoco",
                 "repo": "wpfui",
-                "stars": 9788,
+                "stars": 9790,
                 "topics": [
                   "csharp",
                   "dotnet",
@@ -208,7 +208,7 @@
                 "open_issues": 4,
                 "owner": "Kinnara",
                 "repo": "ModernWpf",
-                "stars": 4968,
+                "stars": 4969,
                 "topics": [
                   "csharp",
                   "desktop",
@@ -286,7 +286,7 @@
                 "open_issues": 50,
                 "owner": "benruehl",
                 "repo": "adonis-ui",
-                "stars": 1867,
+                "stars": 1866,
                 "topics": [
                   "color-scheme",
                   "csharp",
@@ -385,7 +385,7 @@
                 "open_issues": 94,
                 "owner": "iNKORE-NET",
                 "repo": "UI.WPF.Modern",
-                "stars": 1050,
+                "stars": 1051,
                 "topics": [
                   "controls",
                   "csharp-library",
@@ -534,7 +534,7 @@
                 "open_issues": 155,
                 "owner": "mpvnet-player",
                 "repo": "mpv.net",
-                "stars": 5600,
+                "stars": 5605,
                 "topics": [
                   "audio-player",
                   "command-line",
@@ -883,7 +883,7 @@
                 "open_issues": 17,
                 "owner": "Federerer",
                 "repo": "Notifications.Wpf",
-                "stars": 718,
+                "stars": 717,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:37:54.993Z"
@@ -904,7 +904,7 @@
                 "open_issues": 34,
                 "owner": "samhocevar",
                 "repo": "emoji.wpf",
-                "stars": 418,
+                "stars": 419,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:37:54.993Z"
@@ -1304,7 +1304,7 @@
             "open_issues": 139,
             "owner": "MaterialDesignInXAML",
             "repo": "MaterialDesignInXamlToolkit",
-            "stars": 16313,
+            "stars": 16311,
             "topics": [
               "c-sharp",
               "design",
@@ -1372,7 +1372,7 @@
             "open_issues": 4,
             "owner": "Kinnara",
             "repo": "ModernWpf",
-            "stars": 4968,
+            "stars": 4969,
             "topics": [
               "csharp",
               "desktop",
@@ -1759,7 +1759,7 @@
             "open_issues": 17,
             "owner": "maximcus",
             "repo": "WPFTabTip",
-            "stars": 111,
+            "stars": 110,
             "topics": [
               "osk",
               "tabtip",
@@ -1843,7 +1843,7 @@
             "open_issues": 17,
             "owner": "snoopwpf",
             "repo": "snoopwpf",
-            "stars": 2554,
+            "stars": 2556,
             "topics": [
               "hacktoberfest",
               "snoop",
@@ -1942,7 +1942,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:28:32.434Z",
+    "last_updated": "2026-12-03T10:56:13.536Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome WPF resources, libraries and UI controls.",

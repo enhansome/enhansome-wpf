@@ -2,7 +2,7 @@
 
 A collection of awesome WPF resources, libraries and UI controls.
 
-Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,126 | 🐛 102 | 📅 2026-09-02, [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,747 | 🐛 242 | 📅 2026-03-26, [awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) ⭐ 21,471 | 🐛 236 | 🌐 C# | 📅 2026-02-27.
+Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,785 | 🐛 102 | 📅 2026-09-02, [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,749 | 🐛 242 | 📅 2026-03-26, [awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) ⭐ 21,472 | 🐛 236 | 🌐 C# | 📅 2026-02-27.
 
 ## Contents
 
@@ -22,7 +22,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,126 | �
 
 ## General
 
-* [Windows Presentation Foundation (WPF) | GitHub](https://github.com/dotnet/wpf) ⭐ 7,770 | 🐛 1,698 | 🌐 C# | 📅 2026-12-01 - Windows Presentation Foundation GitHub Repository | WPF is a .NET Core UI framework for building Windows desktop applications.
+* [Windows Presentation Foundation (WPF) | GitHub](https://github.com/dotnet/wpf) ⭐ 7,770 | 🐛 1,701 | 🌐 C# | 📅 2026-12-03 - Windows Presentation Foundation GitHub Repository | WPF is a .NET Core UI framework for building Windows desktop applications.
 * [WPF-Samples](https://github.com/microsoft/WPF-Samples) ⭐ 5,747 | 🐛 85 | 🌐 C# | 📅 2026-11-18 - Microsoft Repository for WPF related samples.
 * [Windows Presentation Foundation](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/) - Windows Presentation Foundation for .NET documentation | Microsoft Learn.
 * [What's new in WPF for .NET 10](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/whats-new/net100)
@@ -33,17 +33,17 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,126 | �
 
 ### Control Suites
 
-* [Material Design In XAML Toolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) ⭐ 16,313 | 🐛 139 | 🌐 C# | 📅 2026-11-23 - (FREE, OPEN SOURCE) Google's Material Design in XAML & WPF, for C# & VB.Net.
+* [Material Design In XAML Toolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) ⭐ 16,311 | 🐛 139 | 🌐 C# | 📅 2026-11-23 - (FREE, OPEN SOURCE) Google's Material Design in XAML & WPF, for C# & VB.Net.
 * [Mahapps.Metro](https://github.com/MahApps/MahApps.Metro) ⭐ 9,841 | 🐛 6 | 🌐 C# | 📅 2026-11-02 - (FREE, OPEN SOURCE) A framework that allows developers to cobble together a better UI for their own WPF applications with minimal effort.
-* [WPF UI](https://github.com/lepoco/wpfui) ⭐ 9,788 | 🐛 457 | 🌐 C# | 📅 2026-11-17 - (FREE, OPEN SOURCE) Modern styles and controls for WPF application inspired by the modern Microsoft Fluent Design System. A simple way to make your application written in WPF keep up with modern design trends. Design of the interface, choice of colors and the appearance of the controls were inspired by projects made by Microsoft for Windows 11.
+* [WPF UI](https://github.com/lepoco/wpfui) ⭐ 9,790 | 🐛 454 | 🌐 C# | 📅 2026-11-17 - (FREE, OPEN SOURCE) Modern styles and controls for WPF application inspired by the modern Microsoft Fluent Design System. A simple way to make your application written in WPF keep up with modern design trends. Design of the interface, choice of colors and the appearance of the controls were inspired by projects made by Microsoft for Windows 11.
 * [HandyControl](https://github.com/handyOrg/HandyControl) ⭐ 7,235 | 🐛 329 | 🌐 C# | 📅 2026-10-15 - (FREE, OPEN SOURCE) Contains some simple and commonly used WPF controls.
-* [ModernWPF UI Library](https://github.com/Kinnara/ModernWpf) ⭐ 4,968 | 🐛 4 | 🌐 C# | 📅 2026-11-16 - (FREE, OPEN SOURCE) Modern styles and controls for your WPF applications.
+* [ModernWPF UI Library](https://github.com/Kinnara/ModernWpf) ⭐ 4,969 | 🐛 4 | 🌐 C# | 📅 2026-11-16 - (FREE, OPEN SOURCE) Modern styles and controls for your WPF applications.
 * [Extended WPF Toolkit](https://github.com/xceedsoftware/wpftoolkit) ⭐ 4,172 | 🐛 785 | 🌐 C# | 📅 2026-06-11 - (FREE FOR NON COMMERCIAL USE, OPEN SOURCE) WPF controls, components and utilities for creating next generation Windows applications.
 * [Modern UI for WPF (MUI)](https://github.com/firstfloorsoftware/mui) ⚠️ Archived - (FREE, OPEN SOURCE) A set of controls and styles converting your WPF application into a great looking Modern UI app.
-* [Adonis-UI](https://github.com/benruehl/adonis-ui) ⭐ 1,867 | 🐛 50 | 🌐 C# | 📅 2022-09-29 - (FREE, OPEN SOURCE) Lightweight UI toolkit for WPF applications offering classic but enhanced windows visuals.
+* [Adonis-UI](https://github.com/benruehl/adonis-ui) ⭐ 1,866 | 🐛 50 | 🌐 C# | 📅 2022-09-29 - (FREE, OPEN SOURCE) Lightweight UI toolkit for WPF applications offering classic but enhanced windows visuals.
 * [Ookii Dialogs WPF](https://github.com/ookii-dialogs/ookii-dialogs-wpf) ⭐ 1,344 | 🐛 44 | 🌐 C# | 📅 2026-01-23 - (FREE, OPEN SOURCE) A set of dialogs for your WPF applications. Included are classes for task dialogs, credential dialog, progress dialog, and common file dialogs.
 * [ControlzEx](https://github.com/ControlzEx/ControlzEx) ⭐ 1,076 | 🐛 9 | 🌐 C# | 📅 2026-11-18 - (FREE, OPEN SOURCE) Shared Controlz for WPF.
-* [UI.WPF.Modern](https://github.com/iNKORE-NET/UI.WPF.Modern) ⭐ 1,050 | 🐛 94 | 🌐 C# | 📅 2026-11-06 - (FREE, OPEN SOURCE) An innovative UI library for Windows Presentation Foundation (WPF) applications, designed to emulate the sleek and modern aesthetics of the Fluent Design system found in WinUI.
+* [UI.WPF.Modern](https://github.com/iNKORE-NET/UI.WPF.Modern) ⭐ 1,051 | 🐛 94 | 🌐 C# | 📅 2026-11-06 - (FREE, OPEN SOURCE) An innovative UI library for Windows Presentation Foundation (WPF) applications, designed to emulate the sleek and modern aesthetics of the Fluent Design system found in WinUI.
 * [Material Design Extensions](https://github.com/spiegelp/MaterialDesignExtensions) ⭐ 804 | 🐛 77 | 🌐 C# | 📅 2024-03-07 - (FREE, OPEN SOURCE) Material Design Extensions is based on Material Design in XAML Toolkit to provide additional controls and features for WPF apps.
 * [WPFSpark](https://github.com/ratishphilip/wpfspark) ⭐ 571 | 🐛 3 | 🌐 C# | 📅 2022-11-17 - (FREE, OPEN SOURCE) A rich UserControl library to enhance the look and feel of WPF applications.
 * [MosaicUIWpf](https://github.com/blakepell/MosaicUIWpf) ⭐ 22 | 🐛 0 | 🌐 C# | 📅 2026-11-28 - (FREE, OPEN SOURCE) Mosaic UI for WPF is a control library that seeks to provide compartmentalized controls.
@@ -58,7 +58,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,126 | �
 ### Individual Controls
 
 * [CefSharp](https://github.com/cefsharp/cefsharp) ⭐ 10,269 | 🐛 69 | 🌐 C# | 📅 2026-11-28 - (FREE, OPEN SOURCE) .NET (WPF and Windows Forms) bindings for the Chromium Embedded Framework.
-* [mpv.net](https://github.com/stax76/mpv.net) ⭐ 5,600 | 🐛 155 | 🌐 C# | 📅 2026-02-09 - (FREE, OPEN SOURCE) mpv.net is a modern media player for Windows that works just like mpv.
+* [mpv.net](https://github.com/stax76/mpv.net) ⭐ 5,605 | 🐛 155 | 🌐 C# | 📅 2026-02-09 - (FREE, OPEN SOURCE) mpv.net is a modern media player for Windows that works just like mpv.
 * [Fluent.Ribbon](https://github.com/fluentribbon/Fluent.Ribbon) ⭐ 2,767 | 🐛 16 | 🌐 C# | 📅 2026-09-13 - (FREE, OPEN SOURCE) Fluent.Ribbon is a library that implements an Office-like user interface for the Windows Presentation Foundation (WPF).
 * [Dragablz](https://github.com/ButchersBoy/Dragablz) ⭐ 2,332 | 🐛 140 | 🌐 C# | 📅 2024-05-22 - (FREE, OPEN SOURCE) Tearable tab control for WPF, which includes docking, tool windows and MDI.
 * [AvalonEdit](https://github.com/icsharpcode/AvalonEdit) ⭐ 2,091 | 🐛 117 | 🌐 C# | 📅 2025-12-04 - (FREE, OPEN SOURCE) AvalonEdit is the name of the WPF-based text editor in SharpDevelop 4.x.
@@ -70,8 +70,8 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,126 | �
 * [ConsoleControl](https://github.com/dwmkerr/consolecontrol) ⭐ 789 | 🐛 36 | 🌐 C# | 📅 2026-09-10 - (FREE, OPEN SOURCE) ConsoleControl is a C# class library that lets you embed a console in a WinForms or WPF application.
 * [LoadingIndicators.WPF](https://github.com/zeluisping/LoadingIndicators.WPF) ⭐ 740 | 🐛 6 | 🌐 C# | 📅 2022-04-06 - (FREE, OPEN SOURCE) LoadingIndicators.WPF is a collection of 8 animated loading indicators for WPF compatible with MahApps.Metro.
 * [Xaml-Math](https://github.com/ForNeVeR/xaml-math) ⭐ 721 | 🐛 98 | 🌐 C# | 📅 2026-12-01 - (FREE, OPEN SOURCE) XAML-Math is a collection of .NET libraries for rendering mathematical formulae using the LaTeX typesetting style, for the WPF and Avalonia XAML-based frameworks.
-* [Notifications.Wpf](https://github.com/Federerer/Notifications.Wpf) ⭐ 718 | 🐛 17 | 🌐 C# | 📅 2021-10-20 - (FREE, OPEN SOURCE) WPF toast notifications.
-* [Emoji.Wpf](https://github.com/samhocevar/emoji.wpf) ⭐ 418 | 🐛 34 | 🌐 C# | 📅 2026-09-24 - (FREE, OPEN SOURCE) Emoji.Wpf is an implementation of color Emoji rendering for WPF.
+* [Notifications.Wpf](https://github.com/Federerer/Notifications.Wpf) ⭐ 717 | 🐛 17 | 🌐 C# | 📅 2021-10-20 - (FREE, OPEN SOURCE) WPF toast notifications.
+* [Emoji.Wpf](https://github.com/samhocevar/emoji.wpf) ⭐ 419 | 🐛 34 | 🌐 C# | 📅 2026-09-24 - (FREE, OPEN SOURCE) Emoji.Wpf is an implementation of color Emoji rendering for WPF.
 * [Wpf.Notifications](https://github.com/Enterwell/Wpf.Notifications) ⭐ 414 | 🐛 5 | 🌐 C# | 📅 2020-11-11 - (FREE, OPEN SOURCE) WPF notifications UI controls (as seen in VS Code).
 * [WPF AutoComplete TextBox](https://github.com/quicoli/WPF-AutoComplete-TextBox) ⭐ 413 | 🐛 0 | 🌐 C# | 📅 2025-08-07 - (FREE, OPEN SOURCE) An autocomplete TextBox for WPF.
 * [WPF-MediaKit](https://github.com/Sascha-L/WPF-MediaKit) ⭐ 385 | 🐛 45 | 🌐 C# | 📅 2025-01-23 - (FREE, OPEN SOURCE) A library to quickly build DirectShow media player controls in WPF. The kit comes with a video player.MediaUriElement (a WPF MediaElement replacement), a VideoCaptureElement for web cams and a DVDPlayerElement.
@@ -102,9 +102,9 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,126 | �
 
 ## Themes
 
-* [Material Design In XAML Toolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) ⭐ 16,313 | 🐛 139 | 🌐 C# | 📅 2026-11-23 - (FREE, OPEN SOURCE) Material Design UI libraries, styles and additional controls.
+* [Material Design In XAML Toolkit](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) ⭐ 16,311 | 🐛 139 | 🌐 C# | 📅 2026-11-23 - (FREE, OPEN SOURCE) Material Design UI libraries, styles and additional controls.
 * [Mahapps.Metro](https://github.com/MahApps/MahApps.Metro) ⭐ 9,841 | 🐛 6 | 🌐 C# | 📅 2026-11-02 - (FREE, OPEN SOURCE) A framework that allows developers to cobble together a better UI for their own WPF applications with minimal effort.
-* [ModernWPF UI Library](https://github.com/Kinnara/ModernWpf) ⭐ 4,968 | 🐛 4 | 🌐 C# | 📅 2026-11-16 - (FREE, OPEN SOURCE) Modern styles and controls for your WPF applications.
+* [ModernWPF UI Library](https://github.com/Kinnara/ModernWpf) ⭐ 4,969 | 🐛 4 | 🌐 C# | 📅 2026-11-16 - (FREE, OPEN SOURCE) Modern styles and controls for your WPF applications.
 * [Wpf Office Theme](https://github.com/TanyaPristupova/WpfOfficeTheme) ⭐ 167 | 🐛 1 | 🌐 C# | 📅 2016-07-06 - (FREE, OPEN SOURCE) WPF theme influenced by minimalistic MS Office style.
 
 ## Libraries
@@ -119,7 +119,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,126 | �
 * [Elmish.WPF](https://github.com/elmish/Elmish.WPF) ⭐ 465 | 🐛 61 | 🌐 F# | 📅 2024-10-01 - (FREE, OPEN SOURCE) The good parts of MVVM (the data bindings) with the simplicity and robustness of an MVU architecture for the rest of your app. Never write a ViewModel class again!
 * [DeftSharp.Windows.Input](https://github.com/Empiree/DeftSharp.Windows.Input) ⭐ 152 | 🐛 2 | 🌐 C# | 📅 2026-10-23 - (FREE, OPEN SOURCE) A simple keyboard/mouse event handler for WPF applications.
 * [Serilog.Sinks.RichTextBox.Wpf](https://github.com/augustoproiete/serilog-sinks-richtextbox) ⭐ 145 | 🐛 19 | 🌐 C# | 📅 2026-01-23 - (FREE, OPEN SOURCE) A Serilog sink that writes log events to any WPF RichTextBox control with coloring and custom theme support.
-* [WPFTabTip](https://github.com/maximcus/WPFTabTip) ⭐ 111 | 🐛 17 | 🌐 C# | 📅 2018-05-13 - (FREE, OPEN SOURCE) Simple TabTip / Virtual Keyboard integration for WPF apps on Win 8.1 and Win 10.
+* [WPFTabTip](https://github.com/maximcus/WPFTabTip) ⭐ 110 | 🐛 17 | 🌐 C# | 📅 2018-05-13 - (FREE, OPEN SOURCE) Simple TabTip / Virtual Keyboard integration for WPF apps on Win 8.1 and Win 10.
 * [Gu.Localization](https://github.com/GuOrg/Gu.Localization) ⭐ 76 | 🐛 25 | 🌐 C# | 📅 2026-10-29 - (FREE, OPEN SOURCE) Localization for WPF using ResourceManager.
 * [UpbeatUI](https://github.com/pulselyre/UpbeatUI) ⭐ 25 | 🐛 0 | 🌐 C# | 📅 2025-01-20 - (FREE, OPEN SOURCE) A lightweight MVVM framework for quickly developing mobile-style applications for Windows.
 * [Ab3d.DXEngine](https://www.ab4d.com/DXEngine.aspx) (PAID, COMMERCIAL) - Super fast 3D rendering engine for WPF 3D and Ab3d.PowerToys objects.
@@ -130,7 +130,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,126 | �
 
 ## Utilities
 
-* [Snoop](https://github.com/snoopwpf/snoopwpf) ⭐ 2,554 | 🐛 17 | 🌐 C# | 📅 2026-11-29 - (FREE, OPEN SOURCE) Snoop is the open source WPF spying utility. It allows you to spy/browse the visual tree of a running application.
+* [Snoop](https://github.com/snoopwpf/snoopwpf) ⭐ 2,556 | 🐛 17 | 🌐 C# | 📅 2026-11-29 - (FREE, OPEN SOURCE) Snoop is the open source WPF spying utility. It allows you to spy/browse the visual tree of a running application.
 * [XAML Viewer](https://github.com/huangjia2107/XamlViewer) ⭐ 295 | 🐛 3 | 🌐 C# | 📅 2022-09-20 - (FREE, OPEN SOURCE) XAML Viewer is a lightweight XAML editor.
 * [XAMLFiddle](https://www.xamlfiddle.com/) - (FREE VERSION, COMMERCIAL) The Ultimate Lightweight XAML Editor.
 
@@ -175,4 +175,4 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,126 | �
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
